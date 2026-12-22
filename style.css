@@ -1,0 +1,147 @@
+/* 每個 Domain 一個固定顏色，像活頁夾的分頁標籤；其餘保持黑白 */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #10131a);
+  --ink: light-dark(#14171f, #e9ecf2);
+  --soft: light-dark(#59606e, #a3abba);
+  --line: light-dark(#d5d9e0, #323947);
+  --field: light-dark(#f1f3f6, #1b202b);
+  --d1: #1d4e89; --d2: #ac2230; --d3: #0e6759; --d4: #9a4600; --d5: #5b3a8c;
+  --t1: light-dark(#1d4e89, #8fbcf2); --t2: light-dark(#ac2230, #ff9ba3); --t3: light-dark(#0e6759, #74d3c1);
+  --t4: light-dark(#9a4600, #f6b27a); --t5: light-dark(#5b3a8c, #c6abf2);
+  --ok: light-dark(#0e6759, #74d3c1); --bad: light-dark(#ac2230, #ff9ba3);
+  --mark: light-dark(#ffe27a, #6b5600);
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }
+[data-d="1"] { --c: var(--d1); --t: var(--t1) } [data-d="2"] { --c: var(--d2); --t: var(--t2) }
+[data-d="3"] { --c: var(--d3); --t: var(--t3) } [data-d="4"] { --c: var(--d4); --t: var(--t4) }
+[data-d="5"] { --c: var(--d5); --t: var(--t5) }
+
+* { box-sizing: border-box; min-width: 0 }
+html { scroll-padding-top: 76px }
+body { margin: 0; background: var(--bg); color: var(--ink); overflow-x: clip;
+  font: 16.5px/1.8 "Atkinson Hyperlegible Next", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif }
+a { color: inherit; text-underline-offset: .2em }
+:focus-visible { outline: 3px solid light-dark(#1d4e89, #8fbcf2); outline-offset: 2px }
+main:focus { outline: none }
+button, input, select { font: inherit; color: inherit }
+button { cursor: pointer }
+.scroll { overflow-x: auto }
+.skip { position: absolute; left: -999px } .skip:focus { left: 12px; top: 12px; z-index: 9; background: var(--bg); padding: 8px 14px }
+
+.top { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: auto minmax(0, 440px) 1fr; align-items: center; gap: 24px;
+  padding: 8px 24px; background: var(--bg); border-bottom: 2px solid var(--ink) }
+.brand { font-weight: 800; font-size: 19px; text-decoration: none; white-space: nowrap }
+.brand span { font-weight: 400 }
+.top input { width: 100%; height: 44px; padding: 0 14px; border: 1px solid var(--soft); border-radius: 4px; background: var(--bg) }
+.top nav { display: flex; gap: 4px; justify-content: flex-end }
+.top nav a { padding: 8px 12px; text-decoration: none; white-space: nowrap }
+.top nav a:hover, .top nav a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px }
+
+.shell { display: grid; grid-template-columns: 1fr; max-width: 1320px; margin: 0 auto }
+.side { display: none }
+main { padding: 0 24px 80px }
+footer { padding: 24px; border-top: 1px solid var(--line); color: var(--soft); font-size: 14px }
+footer p { max-width: 70em; margin: 0 auto }
+
+/* 首頁：欄寬就是考試比重 */
+.map { display: grid; grid-template: auto auto auto 1fr / 16fr 24fr 19fr 27fr 14fr; margin: 0 -24px }
+.map section { background: var(--c); color: #fff; padding: 20px 14px 28px; display: grid; grid-template-rows: subgrid; grid-row: span 4; align-content: start }
+.map .w { display: block; font-size: 42px; font-weight: 800; line-height: 1.05 }
+.map h2 { margin: 10px 0 2px; font-size: 19px; line-height: 1.35 }
+.map .en { margin: 0 0 14px; font-size: 14px; line-height: 1.4 }
+.map ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid #fff }
+.map li a { display: block; padding: 9px 0; font-size: 15px; line-height: 1.45; text-decoration: none; border-bottom: 1px solid #ffffff66 }
+.map li a:hover { text-decoration: underline }
+.map li b { display: block; font-size: 16px }
+.map :focus-visible { outline-color: #fff }
+.nb { white-space: nowrap }
+.home h1 { font-size: clamp(30px, 4.4vw, 48px); line-height: 1.2; margin: 36px 0 8px; font-weight: 800 }
+.home .lead { max-width: 44em; margin: 0 0 28px }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 40px; margin: 40px 0 0 }
+.facts h3 { margin: 0 0 4px; font-size: 18px } .facts p { margin: 0 0 20px }
+
+/* 教學頁 */
+.side a { display: grid; grid-template-columns: 2.4em 1fr; padding: 6px 8px; font-size: 14.5px; line-height: 1.5; text-decoration: none }
+.side a:hover { background: var(--field) }
+.side a[aria-current] { background: var(--c); color: #fff }
+.side summary { padding: 10px 8px; font-weight: 600; font-size: 15px; line-height: 1.4; cursor: pointer; color: var(--t) }
+.side details { border-bottom: 1px solid var(--line) }
+.hd { margin: 0 -24px 0; padding: 28px 24px 24px; background: var(--c); color: #fff }
+.hd h1 { margin: 0; font-size: clamp(27px, 3.4vw, 40px); line-height: 1.25; font-weight: 800 }
+.hd p { margin: 6px 0 0; max-width: 60em; line-height: 1.5 }
+.hd .meta { font-size: 14.5px; margin-top: 14px }
+.tabs { display: flex; gap: 0; margin: 0 -24px 28px; padding: 0 24px; border-bottom: 1px solid var(--line); overflow-x: auto }
+.tabs a { flex: none; padding: 12px 18px; text-decoration: none; border-bottom: 4px solid transparent }
+.tabs a[aria-current] { border-color: var(--t); font-weight: 600 }
+.toc { margin-bottom: 28px; padding: 12px 18px; background: var(--field) }
+.toc summary { cursor: pointer; font-weight: 600 }
+.toc ul { list-style: none; margin: 8px 0 4px; padding: 0; columns: 2 260px; column-gap: 28px; font-size: 15px }
+.toc li a { display: block; padding: 4px 0; text-decoration: none; line-height: 1.5 } .toc li a:hover { text-decoration: underline }
+.prose { max-width: 47em }
+.prose h2 { margin: 2.4em 0 .5em; font-size: 24px; line-height: 1.4; font-weight: 800; color: var(--t) }
+.prose h3 { margin: 1.6em 0 .3em; font-size: 18.5px }
+.prose p, .prose ul, .prose ol { margin: 0 0 1em } .prose ul, .prose ol { padding-left: 1.5em } .prose li { margin: .25em 0 } .prose li > ul { margin: .25em 0 }
+table { border-collapse: collapse; width: 100%; font-size: 15.5px; line-height: 1.6 }
+.prose .scroll { margin: 0 0 1.3em }
+th { white-space: nowrap; text-align: left; font-weight: 600; border-bottom: 2px solid var(--ink) }
+td { border-bottom: 1px solid var(--line); vertical-align: top }
+th, td { padding: 8px 14px 8px 0 }
+code { font: .92em ui-monospace, "Cascadia Mono", Consolas, monospace; background: var(--field); padding: .1em .35em; overflow-wrap: anywhere }
+pre { overflow-x: auto; background: var(--field); padding: 14px 16px; line-height: 1.6; font-size: 15px } pre code { background: none; padding: 0; overflow-wrap: normal }
+.math { margin: 1em 0; font-size: 1.12em }
+.tag { display: inline-block; margin: 0 .4em; padding: 0 .5em; border: 1px solid currentColor; font-size: 13px; line-height: 1.6; font-weight: 400; color: var(--soft); vertical-align: .1em; white-space: nowrap }
+aside { margin: 0 0 1.3em; padding: 14px 18px; background: var(--field) }
+aside > :last-child { margin-bottom: 0 } aside .kind { display: block; line-height: 1.5 }
+aside.exam { background: light-dark(#fff1b8, #3a3110) }
+aside.mix .kind { color: var(--t) }
+.pn { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 47em; margin-top: 56px; border-top: 2px solid var(--ink) }
+.pn a { padding: 14px 0; text-decoration: none; line-height: 1.5 } .pn a:hover { text-decoration: underline } .pn a:last-child { text-align: right; grid-column: 2 } .pn small { display: block; color: var(--soft) }
+
+/* 測驗 */
+.q { max-width: 47em; margin: 0 0 44px } .q > p { font-size: 18px; line-height: 1.6; font-weight: 600; margin: 0 0 14px }
+.opt { display: block; width: 100%; min-height: 48px; margin: 0 0 8px; padding: 10px 16px; text-align: left; line-height: 1.5; background: var(--bg); border: 1px solid var(--soft); border-radius: 4px }
+.opt:hover:not(:disabled) { background: var(--field) }
+.opt:disabled { cursor: default; color: inherit; opacity: 1 }
+.opt .why { display: block; margin-top: 4px; font-size: 15.5px; color: var(--soft) }
+.opt.ok { border: 2px solid var(--ok) } .opt.ok .v { color: var(--ok) }
+.opt.no { border: 2px solid var(--bad) } .opt.no .v { color: var(--bad) }
+.opt .v { font-weight: 800; margin-right: .5em }
+.btn { min-height: 46px; padding: 8px 20px; border: 2px solid var(--ink); border-radius: 4px; background: var(--bg); font-weight: 600 }
+.btn:hover { background: var(--field) } .btn.main { background: var(--ink); color: var(--bg) }
+.score { max-width: 47em; padding: 18px; background: var(--field) } .score p { margin: 0 0 12px }
+
+/* flashcards */
+.deck { max-width: 47em }
+.pick { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; margin: 0 0 18px }
+.pick label { display: grid; font-size: 14.5px; line-height: 1.7; flex: 1 1 260px }
+select, .filter { height: 46px; padding: 0 12px; border: 1px solid var(--soft); border-radius: 4px; background: var(--bg); width: 100% }
+.card { display: grid; place-content: center; width: 100%; min-height: 290px; padding: 32px 28px; text-align: center; border: 0; border-radius: 4px; background: var(--c); color: #fff; font-size: clamp(23px, 3.4vw, 32px); line-height: 1.45; font-weight: 600 }
+.card.back { background: var(--field); color: var(--ink); font-size: clamp(18px, 2.4vw, 22px); font-weight: 400; line-height: 1.75 }
+.card small { display: block; margin-bottom: 10px; font-size: 15px; font-weight: 400; color: inherit }
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; align-items: center } .row .grow { flex: 1 }
+
+/* 搜尋與縮寫表 */
+.plain h1 { font-size: clamp(27px, 3.4vw, 40px); margin: 32px 0 6px; line-height: 1.25 }
+.hit { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); text-decoration: none; max-width: 60em; line-height: 1.6 }
+.hit b { color: var(--t) } .hit:hover b { text-decoration: underline } .hit span { display: block; font-size: 15px; color: var(--soft) }
+mark { background: var(--mark); color: inherit }
+.terms td:first-child { font-weight: 800; white-space: nowrap } .terms td:last-child { white-space: nowrap }
+.empty { padding: 24px 0 }
+
+@media (min-width: 1040px) {
+  .shell.with-side { grid-template-columns: 290px minmax(0, 1fr) }
+  .with-side .side { display: block; position: sticky; top: 62px; align-self: start; max-height: calc(100vh - 62px); overflow-y: auto; border-right: 1px solid var(--line); padding: 8px 8px 40px }
+  .with-side main { padding-left: 40px } .with-side .hd { margin-left: -40px; padding-left: 40px } .with-side .tabs { margin-left: -40px; padding-left: 40px }
+}
+@media (max-width: 860px) {
+  .top { grid-template-columns: 1fr auto; gap: 6px 12px; padding: 8px 16px }
+  .top form { grid-column: 1 / -1; grid-row: 2 } .top nav a { padding: 8px 7px; font-size: 15px }
+  html { scroll-padding-top: 122px } .brand span { display: none }
+  main { padding: 0 16px 60px } .hd, .tabs, .map { margin-left: -16px; margin-right: -16px } .hd, .tabs { padding-left: 16px; padding-right: 16px }
+  .map { display: block } .map section { display: block; padding: 20px 16px 24px }
+  .map .w { width: calc(var(--w) * 3.5%); min-width: 2.2em; border-bottom: 6px solid #fff; padding-bottom: 4px }
+  table.c4, table.c5 { min-width: 560px } td, th { padding-right: 10px }
+  .terms thead { display: none } .terms tr { display: grid; grid-template-columns: 5.5em 1fr auto; padding: 10px 0; border-bottom: 1px solid var(--line) } .terms td { border: 0; padding: 0 8px 0 0 } .terms td:nth-child(3) { grid-column: 2; grid-row: 2 }
+}

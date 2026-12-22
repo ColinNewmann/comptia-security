@@ -1,0 +1,192 @@
+# 縮寫 | 全名 | 中文說明 | objective | 官方考綱縮寫表收錄為 y
+AAA | Authentication, Authorization, and Accounting | 驗證身分、授予權限、記錄活動 | 1.1 | y
+ABAC | Attribute-Based Access Control | 依身分、位置、時間等多種屬性授權 | 4.5 |
+ACL | Access Control List | 列出允許或拒絕存取的規則清單 | 4.1 |
+AES | Advanced Encryption Standard | 目前主流的 symmetric 加密演算法 | 1.3 |
+AI | Artificial Intelligence | 人工智慧 | 2.6 | y
+ALE | Annualized Loss Expectancy | 每年預期損失，等於 SLE 乘 ARO | 5.2 | y
+AML/CTF | Anti-money Laundering/Counter-terrorism Financing | 防制洗錢與打擊資助恐怖主義 | 5.4 | y
+APT | Advanced Persistent Threat | 技術高且長期潛伏的攻擊 | 2.3 | y
+ARO | Annualized Rate of Occurrence | 每年發生次數 | 5.2 | y
+ARP | Address Resolution Protocol | 由 IP 查詢 MAC 位址的協定 | 2.5 |
+ASLR | Address Space Layout Randomization | 隨機配置記憶體位址以防 exploit | 2.5 |
+AUP | Acceptable Use Policy | 規範公司資源如何使用的政策 | 5.1 | y
+BCP | Business Continuity Plan | 災難期間維持業務運作的計畫 | 3.4 |
+BEC | Business Email Compromise | 冒充或盜用商務信箱進行詐騙 | 5.6 | y
+BIA | Business Impact Analysis | 分析業務中斷的影響 | 5.2 |
+BIMI | Brand Indicators for Message Identification | 在收件匣顯示經驗證的品牌標誌 | 4.1 | y
+BIOS | Basic Input/Output System | 開機時初始化硬體的韌體 | 2.4 | y
+BYOD | Bring Your Own Device | 員工使用個人裝置工作 | 5.1 | y
+C2 | Command and Control | 攻擊者遙控受害主機的伺服器或通道 | 2.5 |
+CA | Certificate Authority | 簽發與背書 digital certificate 的機構 | 1.3 |
+CAB | Change Advisory Board | 審查並核准變更的小組 | 1.2 | y
+CAPTCHA | Completely Automated Public Turing test to tell Computers and Humans Apart | 區分真人與程式的測試 | 2.3 | y
+CASB | Cloud Access Security Broker | 監控並控管使用者對雲端服務的使用 | 3.2 |
+CI/CD | Continuous Integration and Continuous Deployment | 持續整合與持續部署 | 4.6 | y
+CIA | Confidentiality, Integrity, and Availability | 機密性、完整性、可用性 | 1.1 | y
+CIS | Center for Internet Security | 發布 CIS Benchmarks 的非營利組織 | 4.4 |
+COPE | Corporate-Owned, Personally Enabled | 公司擁有、允許個人使用的裝置 | 4.1 |
+CRL | Certificate Revocation List | 已撤銷憑證的清單 | 1.3 | y
+CSPM | Cloud Security Posture Management | 持續檢查雲端設定是否安全 | 4.3 | y
+CSR | Certificate Signing Request | 向 CA 申請憑證的檔案 | 1.3 | y
+CSRF | Cross-Site Request Forgery | 冒用使用者已登入狀態送出請求 | 2.5 |
+CVE | Common Vulnerabilities and Exposures | 公開弱點的唯一編號 | 2.1 | y
+CVSS | Common Vulnerability Scoring System | 0 到 10 的弱點嚴重度評分 | 2.1 | y
+CWE | Common Weakness Enumeration | 弱點類型的分類編號 | 2.1 | y
+CYOD | Choose Your Own Device | 員工從公司清單挑選裝置 | 4.1 |
+DAC | Discretionary Access Control | 由資源擁有者決定權限 | 4.5 |
+DAST | Dynamic Application Security Testing | 在程式執行時測試弱點 | 4.1 |
+DDoS | Distributed Denial of Service | 由多個來源同時癱瘓服務 | 2.5 | y
+DEP | Data Execution Prevention | 禁止在資料區執行程式碼 | 2.5 |
+DHCP | Dynamic Host Configuration Protocol | 自動派發 IP 設定的協定 | 2.5 | y
+DKIM | DomainKeys Identified Mail | 以數位簽章驗證信件 | 4.1 | y
+DLP | Data Loss Prevention | 偵測並阻擋敏感資料外流 | 4.1 | y
+DMARC | Domain-based Message Authentication, Reporting, and Conformance | 定義 SPF/DKIM 失敗時的處理政策 | 4.1 | y
+DNS | Domain Name System | 將網域名稱轉為 IP 位址 | 2.5 | y
+DNSSEC | Domain Name System Security Extensions | 以簽章確保 DNS 紀錄未被竄改 | 2.5 |
+DoS | Denial of Service | 使服務無法使用的攻擊 | 2.5 | y
+DRP | Disaster Recovery Plan | 恢復 IT 系統的計畫 | 3.4 |
+EAP | Extensible Authentication Protocol | 傳遞驗證資訊的框架，用於 802.1X | 4.1 |
+ECC | Elliptic Curve Cryptography | key 較短即有相當強度的 asymmetric 加密 | 1.3 |
+EDR | Endpoint Detection and Response | 監控端點行為並回應威脅 | 4.1 | y
+EF | Exposure Factor | 單次事件的資產損失比例 | 5.2 |
+EOI | Expression of Interest | 徵詢廠商參與意願 | 5.3 | y
+EOL | End of Life | 產品停止販售 | 2.4 |
+EPSS | Exploit Prediction Scoring System | 預測弱點短期內被利用的機率 | 4.3 |
+FAR | False Acceptance Rate | 生物辨識錯誤接受的比率 | 4.5 |
+FDE | Full-Disk Encryption | 加密整顆磁碟 | 1.3 |
+FIM | File Integrity Monitoring | 監控檔案是否被更動 | 4.8 |
+FRR | False Rejection Rate | 生物辨識錯誤拒絕的比率 | 4.5 |
+GBIC | Gigabit Interface Converter | 較舊的網路光電轉換模組 | 3.1 | y
+GDPR | General Data Protection Regulation | 歐盟個人資料保護規則 | 3.3 |
+gMSA | Group Managed Service Account | AD 自動管理密碼的服務帳號 | 3.2 | y
+GRC | Governance, Risk, and Compliance | 治理、風險與合規 | 5.1 |
+HIDS | Host-based Intrusion Detection System | 主機型入侵偵測，只告警 | 4.1 | y
+HIPS | Host-based Intrusion Prevention System | 主機型入侵防禦，可阻擋 | 4.1 | y
+HMAC | Hash-based Message Authentication Code | 以共用 key 搭配 hash 驗證完整性 | 1.3 |
+HR | Human Resources | 人力資源部門 | 4.8 | y
+HSM | Hardware Security Module | 大規模保管 key 的專用硬體 | 1.3 |
+IaaS | Infrastructure as a Service | 租用雲端的運算、儲存與網路 | 3.1 |
+IaC | Infrastructure as Code | 以程式碼定義基礎設施 | 3.1 | y
+IAM | Identity and Access Management | 身分與存取管理 | 4.5 |
+ICS | Industrial Control System | 工業控制系統 | 3.1 |
+IdP | Identity Provider | 負責驗證使用者身分的一方 | 4.5 |
+IDS | Intrusion Detection System | 偵測入侵並告警 | 4.1 | y
+IoC | Indicator of Compromise | 顯示可能遭入侵的跡象 | 2.5 |
+IoT | Internet of Things | 連網的感測器、攝影機等裝置 | 2.3 |
+IP | Internet Protocol | 網際網路通訊協定 | 2.5 | y
+IPAM | Internet Protocol Address Management | 管理與追蹤 IP 位址分配 | 4.3 |
+IPFIX | Internet Protocol Flow Information Export | 以 NetFlow v9 為基礎的開放流量標準 | 4.8 | y
+IPS | Intrusion Prevention System | 偵測並阻擋入侵 | 4.1 | y
+IPSec | Internet Protocol Security | 在網路層提供加密與驗證 | 3.2 | y
+ISAC | Information Sharing and Analysis Center | 同產業共享情資的組織 | 2.1 |
+JIT | Just-in-Time | 需要時才短暫授權 | 4.5 |
+KEV | Known Exploited Vulnerabilities | CISA 的已知遭利用弱點清單 | 2.1 |
+LAN | Local Area Network | 區域網路 | 3.1 | y
+LDAP | Lightweight Directory Access Protocol | 查詢目錄服務的協定 | 4.5 | y
+LLM | Large Language Model | 大型語言模型 | 2.6 | y
+LMS | Learning Management System | 派送與追蹤訓練的平台 | 5.6 | y
+MAC | Mandatory Access Control | 依 label 與 clearance 強制控管；另可指 Media Access Control 位址或 Message Authentication Code | 4.5 |
+MDM | Mobile Device Management | 集中管理行動裝置 | 4.1 | y
+MFA | Multifactor Authentication | 以兩種以上不同類別的因素驗證 | 4.5 | y
+MOA | Memorandum of Agreement | 具體寫明雙方責任的協議 | 5.3 | y
+MOU | Memorandum of Understanding | 表達共同意向的備忘錄 | 5.3 | y
+MSA | Master Service Agreement | 長期合作的總條款 | 5.3 | y
+MSP | Managed Service Provider | 代管 IT 服務的廠商 | 2.3 |
+MTBF | Mean Time Between Failures | 平均故障間隔時間 | 3.4 | y
+MTTR | Mean Time to Repair | 平均修復時間 | 3.4 | y
+NAC | Network Access Control | 控制哪些使用者與裝置可連上網路 | 4.1 |
+NDA | Non-disclosure Agreement | 保密協議 | 5.3 | y
+NFC | Near-field Communication | 極短距離的無線通訊 | 2.3 | y
+NGFW | Next-Generation Firewall | 可辨識應用程式的 firewall | 4.1 |
+NIC | Network Interface Card | 網路介面卡 | 3.1 | y
+NIDS | Network-based Intrusion Detection System | 網路型入侵偵測，只告警 | 4.1 | y
+NIPS | Network-based Intrusion Prevention System | 網路型入侵防禦，可阻擋 | 4.1 | y
+NIST | National Institute of Standards and Technology | 美國國家標準暨技術研究院 | 5.5 |
+NTP | Network Time Protocol | 同步系統時間的協定 | 4.4 |
+NVD | National Vulnerability Database | NIST 維護的弱點資料庫 | 2.1 | y
+OAuth | Open Authorization | 授權第三方存取資源的框架 | 4.5 | y
+OCSP | Online Certificate Status Protocol | 即時查詢憑證撤銷狀態 | 1.3 | y
+OIDC | OpenID Connect | 建立在 OAuth 上的驗證層 | 4.5 |
+OPSEC | Operational Security | 避免洩漏可被攻擊者利用的資訊 | 5.6 |
+OS | Operating System | 作業系統 | 2.4 | y
+OSINT | Open-Source Intelligence | 公開來源情資 | 2.1 |
+OT | Operational Technology | 控制實體設備的系統 | 3.1 | y
+OTP | One-time Password | 一次性密碼 | 4.5 | y
+PaaS | Platform as a Service | 提供開發與執行平台的雲端服務 | 3.1 |
+PAM | Privileged Access Management | 集中控管特權帳號 | 3.2 |
+PBKDF2 | Password-Based Key Derivation Function 2 | 常見的 key stretching 函式 | 1.3 |
+PCI DSS | Payment Card Industry Data Security Standard | 支付卡產業資料安全標準 | 5.4 |
+PDF | Portable Document Formats | 可攜式文件格式 | 2.3 | y
+PEP | Policy Enforcement Point | Zero Trust 中執行存取決定的元件 | 1.1 |
+PFS | Perfect Forward Secrecy | 以臨時 key 保護過去的 session | 1.3 |
+PHI | Protected Health Information | 受保護的健康資訊 | 3.3 |
+PII | Personally Identifiable Information | 可識別個人的資訊 | 3.3 |
+PIR | Post-incident Reporting | 事件後的正式報告 | 4.7 | y
+PKI | Public Key Infrastructure | 管理 digital certificate 的制度 | 1.3 | y
+QR | Quick Response | 二維條碼 | 2.3 | y
+RADIUS | Remote Authentication Dial-In User Service | 集中式 AAA 協定，常用於 802.1X | 4.1 |
+RAID | Redundant Array of Independent Disks | 以多顆磁碟提供容錯或效能 | 3.4 |
+RAT | Remote Access Trojan | 供攻擊者遠端控制的木馬 | 2.5 |
+RBAC | Role-Based Access Control | 依職務授權 | 4.5 |
+RCS | Rich Communication Services | SMS 的後繼訊息標準 | 2.3 | y
+RDP | Remote Desktop Protocol | Windows 遠端桌面協定，TCP 3389 | 2.3 |
+RF | Radio Frequency | 無線電頻率 | 2.3 | y
+RFC | Request for Comments | IETF 發布的技術文件 | 5.1 | y
+RFI | Request for Information | 蒐集廠商一般資訊 | 5.3 | y
+RFP | Request for Proposal | 請廠商提出解決方案 | 5.3 | y
+RFQ | Request for Quote | 請廠商報價 | 5.3 | y
+RoE | Rules of Engagement | 測試的範圍與規則 | 5.3 |
+ROI | Return on Investment | 投資報酬率 | 5.3 | y
+RPO | Recovery Point Objective | 可容忍的資料遺失時間範圍 | 3.4 | y
+RPS | Redundant Power Supply | 備援電源供應器 | 3.4 | y
+RSA | Rivest–Shamir–Adleman | 常見的 asymmetric 加密演算法 | 1.3 |
+RTF | Rich Text Format | 可內嵌物件的文件格式 | 2.3 | y
+RTO | Recovery Time Objective | 可容忍的最長停機時間 | 3.4 | y
+RTOS | Real-Time Operating System | 須在固定時間內回應的作業系統 | 3.1 |
+SaaS | Software as a Service | 直接使用的雲端應用程式 | 3.1 | y
+SAE | Simultaneous Authentication of Equals | WPA3-Personal 的金鑰交換方式 | 4.1 |
+SAML | Security Assertions Markup Language | 以 XML 交換驗證與授權資訊 | 4.5 | y
+SASE | Secure Access Service Edge | SSE 加上 SD-WAN | 3.2 |
+SAST | Static Application Security Testing | 不執行程式的原始碼檢測 | 4.1 |
+SBOM | Software Bill of Materials | 軟體元件清單 | 4.2 |
+SCADA | Supervisory Control and Data Acquisition | 監控工業設備的系統 | 3.1 |
+SCAP | Security Content Automation Protocol | 標準化弱點與設定資訊的格式 | 4.4 | y
+SD-WAN | Software-Defined Wide Area Network | 以軟體管理的廣域網路 | 3.2 |
+SELinux | Security-enhanced Linux | 為 Linux 加上 mandatory access control | 4.1 | y
+SFP | Small Form-factor Pluggable | 可插拔的光纖或銅線網路模組 | 3.1 | y
+SFTP | SSH File Transfer Protocol | 透過 SSH 傳檔，TCP 22 | 3.2 |
+SIEM | Security Information and Event Management | 集中 log、關聯分析與告警 | 4.4 | y
+SLA | Service-Level Agreement | 服務水準的合約承諾 | 5.3 |
+SLE | Single Loss Expectancy | 單次事件損失，等於 AV 乘 EF | 5.2 | y
+SLO | Service-Level Objective | SLA 中可量測的目標 | 5.3 |
+SMS | Short Message Service | 簡訊 | 2.3 | y
+SNMP | Simple Network Management Protocol | 監控與管理網路設備的協定 | 4.4 | y
+SOAR | Security Orchestration, Automation, and Response | 依 playbook 自動回應 | 4.4 | y
+SOC | Security Operations Center | 資安監控中心 | 4.4 | y
+SOP | Standard Operating Procedure | 標準作業程序 | 1.2 | y
+SOW | Statement of Work | 特定專案的工作說明 | 5.3 | y
+SPF | Sender Policy Framework | 列出可代表網域寄信的伺服器 | 4.1 | y
+SQL | Structured Query Language | 查詢資料庫的語言 | 2.5 | y
+SSE | Security Service Edge | 雲端提供的 SWG、CASB、ZTNA 等安全服務 | 3.2 | y
+SSO | Single Sign-on | 登入一次即可使用多個系統 | 4.5 | y
+SSRF | Server-Side Request Forgery | 誘使伺服器存取內部資源 | 2.5 |
+STIX | Structured Threat Information eXpression | 描述威脅情資的格式 | 2.1 |
+SWG | Secure Web Gateway | 過濾與檢查上網流量 | 3.2 |
+TAXII | Trusted Automated eXchange of Intelligence Information | 傳輸威脅情資的協定 | 2.1 |
+TLS | Transport Layer Security | 加密網路傳輸的協定 | 1.3 | y
+TOC | Time-of-check | 檢查條件的時刻 | 2.4 | y
+TOU | Time-of-use | 使用檢查結果的時刻 | 2.4 | y
+TPM | Trusted Platform Module | 主機板上保管 key 的晶片 | 1.3 |
+UPS | Uninterruptible Power Supply | 停電時立即供電的電池設備 | 3.4 | y
+USB | Universal Serial Bus | 通用序列匯流排 | 2.3 | y
+UTM | Unified Threat Management | 整合多種安全功能的設備 | 4.1 | y
+VLAN | Virtual Local Area Network | 以設定切分的邏輯網路 | 3.1 |
+VNC | Virtual Network Computing | 跨平台遠端桌面 | 2.3 | y
+VPN | Virtual Private Network | 在公共網路上建立的加密通道 | 3.2 | y
+WAF | Web Application Firewall | 保護 web application 的 firewall | 4.1 | y
+WIPS | Wireless Intrusion Prevention System | 偵測並阻擋無線威脅 | 4.1 | y
+WORM | Write Once, Read Many | 寫入後不可修改的儲存方式 | 3.4 |
+XDR | Extended Detection and Response | 跨端點、網路、雲端的偵測與回應 | 4.1 | y
+XSS | Cross-Site Scripting | 在其他使用者瀏覽器執行惡意碼 | 2.5 |
+ZTNA | Zero Trust Network Access | 只開放個別應用程式的存取方式 | 3.2 |
