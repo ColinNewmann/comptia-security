@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node tools/build.mjs",
+    "encrypt": "node tools/encrypt.mjs",
+    "deploy": "git subtree push --prefix site origin gh-pages"
   },
   "devDependencies": {
     "katex": "0.19.1",

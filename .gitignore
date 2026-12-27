@@ -1,7 +1,5 @@
 node_modules/
 *.pdf
-# 含書本內容的原始檔，只以 bank.enc 的密文形式進 repo
-exam-data.js
-exam-pbq.js
-content/exam-*.txt
 *key*.txt
+# 含書本內容的原始檔，只以 site/bank.enc 的密文形式進 repo
+private/

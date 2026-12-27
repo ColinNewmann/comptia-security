@@ -2,28 +2,38 @@
 
 CompTIA Security+ V8（SY0-801）的繁體中文自學網站。說明用中文，專有名詞保留英文，測驗題為英文並附中文詳解。
 
-網站：https://colinnewmann.github.io/comptia-security/
+**網站：https://colinnewmann.github.io/comptia-security/**
 
-## 內容
+## 功能
 
-- 依 5 個 Domain、27 個 objective 查找的教學
-- 全站搜尋（按 `/` 直接輸入）與縮寫表
-- Flashcards，可依 Domain 或 objective 選範圍
-- 每個 objective 的小測驗
-- 模擬考：輸入題庫密碼後（任何裝置皆可），計時作答 3 份 90 題的考卷，交卷後看中文詳解與 domain 錯題分析
+- **教學**：依 5 個 Domain、27 個 objective 查找
+- **搜尋與縮寫表**：按 `/` 直接搜尋全站
+- **Flashcards 與小測驗**：依 Domain 或 objective 練習
+- **模擬考**：輸入題庫密碼後作答 3 份 90 題的考卷，交卷後看中文詳解與 domain 錯題分析
 
 標示「PDF 未收錄」的主題，表示在 Professor Messer SY0-701 Course Notes v107 找不到。
 
-## 修改內容
+## 資料夾
 
-教學、flashcards 與題目都在 `content/`，每個 objective 一個檔案。修改後重新產生 `data.js` 與 `exam-data.js`：
+| 位置 | 內容 |
+|---|---|
+| `content/` | 教學、flashcards、小測驗的原始檔，每個 objective 一個檔案，以及縮寫表 |
+| `site/` | 網站本身，也就是 GitHub Pages 上看到的檔案 |
+| `tools/` | 產生網站資料與加密題庫的程式 |
+
+`main` 分支放全部原始檔；`gh-pages` 分支只有 `site/` 的內容，由指令產生，不要直接修改。
+
+## 修改與發布
 
 ```
 npm install
-npm run build
+npm run build      # content/ → site/data.js
+git commit -am "說明這次的修改"
+git push
+npm run deploy     # site/ → gh-pages 分支，網站隨後更新
 ```
 
-格式：
+`content/*.md` 的格式：
 
 - `## 標題 {new}`：`{new}` 會顯示「PDF 未收錄」標籤
 - `> [!考點]`、`> [!混淆]`、`> [!例子]`：提示框
@@ -31,28 +41,20 @@ npm run build
 - `===cards` 之後：`正面 :: 背面`
 - `===quiz` 之後：`Q:` 題目，`+` 正確選項，`-` 錯誤選項，`::` 後面是詳解
 
-## 模擬考怎麼運作
+## 模擬考題庫
 
-書中的題目不得重製，所以 PDF、詳解、PBQ 欄位與答案都打包加密（AES-256-GCM）成 `bank.enc`，repo 裡沒有這些內容的明文。僅供書的持有者本人使用，**密碼不要分享，也不要 commit**。網頁輸入密碼後在瀏覽器內解密，用 `exam-import.js` 與 pdf.js 讀出題目，存在該瀏覽器的 IndexedDB；作答紀錄存在 localStorage，不會跨裝置同步。
+書中的題目不得重製，所以題目 PDF、詳解與答案都加密（AES-256-GCM）成 `site/bank.enc`，repo 裡沒有明文。題庫僅供書的持有者本人使用，**密碼不要分享，也不要 commit**。
 
-修改詳解、更換密碼或 PDF：
+網頁輸入密碼後在瀏覽器內解密，題目與作答紀錄都存在該瀏覽器，不會跨裝置同步。
+
+修改詳解、更換密碼或 PDF（只支援 Practice Exams v1.8）：
 
 ```
-node encrypt.mjs --restore <密碼檔>   # 本機沒有原始檔時
+npm run encrypt -- --restore <密碼檔>   # 還原詳解到 private/（不進 repo）
 npm run build
-node encrypt.mjs <PDF> <密碼檔>       # 再 commit bank.enc 與 bank-ver.js
+npm run encrypt -- <PDF> <密碼檔>       # 更新 site/bank.enc
 ```
-
-- `exam.js`：作答、批改與分析畫面
-- `encrypt.mjs`：產生 `bank.enc`
-- `vendor/`：pdf.js legacy build（Apache-2.0），支援較舊的瀏覽器
-
-只支援 v1.8 版的 PDF。需要透過網址開啟，直接雙擊 `index.html` 無法解鎖。
-
-## 部署
-
-GitHub Pages 設為從 `main` 分支的根目錄部署，不需要其他建置步驟。
 
 ## 來源與聲明
 
-主題範圍依 [CompTIA SY0-801 Exam Objectives](https://www.comptia.org/en/certifications/security/v8/) Document Version 2.0。說明文字、小測驗與詳解為原創，不含教材或考古題原文。本站與 CompTIA、Professor Messer 無關。
+主題範圍依 [CompTIA SY0-801 Exam Objectives](https://www.comptia.org/en/certifications/security/v8/) Document Version 2.0。說明文字、小測驗與詳解為自行撰寫。PDF 讀取使用 [pdf.js](https://mozilla.github.io/pdf.js/)（Apache-2.0）。本站與 CompTIA、Professor Messer 無關。

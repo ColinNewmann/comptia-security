@@ -1,7 +1,9 @@
-// 將 content/*.md 與 glossary.txt 轉成 data.js。用法：npm run build
+// 將 content/ 轉成 site/data.js。用法：npm run build
 import fs from 'node:fs';
 import { marked } from 'marked';
 import katex from 'katex';
+
+process.chdir(new URL('..', import.meta.url).pathname);
 
 const TAG = '<span class="tag">PDF 未收錄</span>';
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -78,12 +80,11 @@ const terms = fs.readFileSync('content/glossary.txt', 'utf8').split('\n').filter
   return { abbr, full, zh, obj, official: official === 'y' };
 }).sort((a, b) => a.abbr.localeCompare(b.abbr, 'en', { sensitivity: 'base' }));
 
-// 模擬考詳解：只放自己寫的中文說明，題目文字由使用者匯入自己的 PDF
+// 模擬考詳解。原始檔在 private/，不進 repo，沒有時略過；見 encrypt.mjs --restore
 const exam = {};
-// 詳解原始檔不進 repo（含書本內容），沒有時略過；見 encrypt.mjs --restore
-const hasExam = fs.existsSync('content/exam-a.txt');
+const hasExam = fs.existsSync('private/exam-a.txt');
 for (const f of hasExam ? ['exam-pbq', 'exam-a', 'exam-b', 'exam-c'] : []) {
-  for (const b of fs.readFileSync(`content/${f}.txt`, 'utf8').trim().split(/\n\n+/)) {
+  for (const b of fs.readFileSync(`private/${f}.txt`, 'utf8').trim().split(/\n\n+/)) {
     const [h, key, ...rows] = b.split('\n'), [id, unit] = h.split(' ');
     const x = Object.fromEntries(rows.map(r => [r.slice(0, r.indexOf(' ')), r.slice(r.indexOf(' ') + 1)]));
     if (exam[id] || !/^[ABC]\d+$/.test(id) || !slugs.has('o' + unit?.replace('.', '-')) || !key.startsWith('* ') || rows.length < 3) problems.push(`${f}: ${h}`);
@@ -91,7 +92,7 @@ for (const f of hasExam ? ['exam-pbq', 'exam-a', 'exam-b', 'exam-c'] : []) {
   }
 }
 if (hasExam) for (const e of 'ABC') for (let i = 1; i <= 90; i++) if (!exam[e + i]) problems.push(`缺少詳解 ${e}${i}`);
-if (hasExam) fs.writeFileSync('exam-data.js', '// 由 build.mjs 產生，請改 content/exam-*.txt 後重新執行 npm run build\nwindow.EXAM = ' + JSON.stringify(exam, null, 1).replace(/</g, '\\u003c') + ';\n');
+if (hasExam) fs.writeFileSync('private/exam-data.js', '// 由 build.mjs 產生，請改 private/exam-*.txt 後重新執行 npm run build\nwindow.EXAM = ' + JSON.stringify(exam, null, 1).replace(/</g, '\\u003c') + ';\n');
 
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 
@@ -102,7 +103,7 @@ const domains = [
   { n: 4, title: 'Security Operations', zh: '安全營運', weight: 27 },
   { n: 5, title: 'Security Program Management and Oversight', zh: '安全計畫管理與監督', weight: 14 },
 ];
-fs.writeFileSync('data.js', '// 由 build.mjs 產生，請改 content/ 後重新執行 npm run build\nwindow.DATA = ' +
+fs.writeFileSync('site/data.js', '// 由 build.mjs 產生，請改 content/ 後重新執行 npm run build\nwindow.DATA = ' +
   JSON.stringify({ domains, objectives, terms }, null, 1).replace(/</g, '\\u003c') + ';\n');
 const sum = k => objectives.reduce((a, o) => a + o[k].length, 0);
 console.log(`${objectives.length} objectives, ${sum('sections') - objectives.length} sections, ${sum('cards')} cards, ${sum('quiz')} questions, ${terms.length} terms, ${Object.keys(exam).length} exam explanations`);
