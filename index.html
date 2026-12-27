@@ -11,6 +11,10 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;800&family=Noto+Sans+TC:wght@400;600;800&display=swap">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
+<script>
+window.applyLook = v => { const r = document.documentElement; if (v.t) r.dataset.theme = v.t; else delete r.dataset.theme; r.style.setProperty('--z', /^[\d.]+$/.test(v.z) ? v.z : 1); };
+try { applyLook(JSON.parse(localStorage.getItem('secplus-look')) || {}); } catch { /* 使用預設 */ }
+</script>
 </head>
 <body>
 <a class="skip" href="#main" id="skip">跳到內容</a>
@@ -20,12 +24,16 @@
     <input id="q" type="search" placeholder="搜尋名詞、縮寫或中文" aria-label="搜尋全站" autocomplete="off">
   </form>
   <nav aria-label="主要">
-    <a href="#home">領域</a>
+    <a href="#home">首頁</a>
+    <button id="unitbtn" aria-expanded="false" aria-controls="side">單元</button>
+    <a href="#review">複習</a>
     <a href="#exam">模擬考</a>
-    <a href="#cards">Flashcards</a>
+    <a href="#cards" class="wide">Flashcards</a>
     <a href="#terms">縮寫表</a>
   </nav>
+  <button class="aa" id="lookbtn" aria-label="顯示設定：深色與字級">Aa</button>
 </header>
+<div id="shade"></div>
 <div class="shell">
   <nav class="side" id="side" aria-label="依 objective 查找"></nav>
   <main id="main" tabindex="-1"><noscript>這個網站需要開啟 JavaScript。</noscript></main>
@@ -33,6 +41,12 @@
 <footer>
   <p>內容依 CompTIA SY0-801 官方考綱（Document Version 2.0）的主題編寫，說明與小測驗皆為原創；模擬考題庫已加密，僅供原書持有者本人以密碼使用。非 CompTIA 或 Professor Messer 官方網站。CompTIA 與 Security+ 為 CompTIA, Inc. 的商標。</p>
 </footer>
+<div id="tip" role="status" hidden></div>
+<dialog id="look" aria-labelledby="lookh"><h2 id="lookh">顯示設定</h2>
+  <fieldset class="modes"><legend>顏色</legend><label><input type="radio" name="t" value=""> 跟隨系統</label><label><input type="radio" name="t" value="light"> 淺色</label><label><input type="radio" name="t" value="dark"> 深色</label></fieldset>
+  <fieldset class="modes"><legend>內文字級</legend><label><input type="radio" name="z" value="0.92"> 小</label><label><input type="radio" name="z" value="1"> 標準</label><label><input type="radio" name="z" value="1.15"> 大</label><label><input type="radio" name="z" value="1.3"> 特大</label></fieldset>
+  <form method="dialog"><button class="btn main">完成</button></form></dialog>
+<script src="study.js"></script>
 <script src="data.js"></script>
 <script src="bank-ver.js"></script>
 <script src="exam.js"></script>

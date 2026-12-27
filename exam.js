@@ -161,7 +161,7 @@ function menu(msg = '') {
       return `<div class="line"><span><b>Practice Exam ${e}</b><small>90 題，前 5 題為 PBQ${best.length ? `。最佳成績 ${Math.max(...best)} / 90` : ''}</small></span><button class="btn main" data-new="${e}">開始 Exam ${e}</button></div>`; }).join('')}
     ${done.length ? `<h2>成績紀錄</h2>${done.map(a => { const s = score(a); return `<div class="line"><span><b>${esc(a.name)}</b><small>${when(a.done)}，${s} / ${a.ids.length}（${Math.round(s / a.ids.length * 100)}%）</small></span>
       <button class="btn" data-see="${a.id}">檢討與分析</button><button class="btn" data-del="${a.id}">刪除</button></div>`; }).join('')}` : ''}
-    <h2>題庫</h2><p>已解鎖 ${bank.list.length} 題，成績只存在這個瀏覽器。<button class="link" id="drop-bank">移除題庫</button></p></div>`;
+    <h2>題庫</h2><p>已解鎖 ${bank.list.length} 題，成績只存在這個瀏覽器，換裝置前可先<a href="#review-sync">同步</a>。<button class="link" id="drop-bank">移除題庫</button></p></div>`;
   main.firstElementChild.onclick = e => {
     const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
     if (d.new) begin(d.new, `Practice Exam ${d.new}`, bank.list.filter(x => x.id[0] === d.new).map(x => x.id), $('[name=timed]:checked').value === '1');
