@@ -8004,6 +8004,20 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "AP",
+   "full": "Access Point",
+   "zh": "無線存取點",
+   "obj": "4.1",
+   "official": false
+  },
+  {
+   "abbr": "API",
+   "full": "Application Programming Interface",
+   "zh": "程式之間交換資料的介面",
+   "obj": "3.1",
+   "official": false
+  },
+  {
    "abbr": "APT",
    "full": "Advanced Persistent Threat",
    "zh": "技術高且長期潛伏的攻擊",
@@ -8039,6 +8053,13 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "AV",
+   "full": "Asset Value",
+   "zh": "資產價值；在紀錄中也常指 Antivirus 防毒",
+   "obj": "5.2",
+   "official": false
+  },
+  {
    "abbr": "BCP",
    "full": "Business Continuity Plan",
    "zh": "災難期間維持業務運作的計畫",
@@ -8051,6 +8072,13 @@ window.DATA = {
    "zh": "冒充或盜用商務信箱進行詐騙",
    "obj": "5.6",
    "official": true
+  },
+  {
+   "abbr": "BGP",
+   "full": "Border Gateway Protocol",
+   "zh": "網際網路骨幹交換路由的協定",
+   "obj": "4.8",
+   "official": false
   },
   {
    "abbr": "BIA",
@@ -8072,6 +8100,13 @@ window.DATA = {
    "zh": "開機時初始化硬體的韌體",
    "obj": "2.4",
    "official": true
+  },
+  {
+   "abbr": "BPA",
+   "full": "Business Partners Agreement",
+   "zh": "規範合夥雙方權利義務與利潤分配",
+   "obj": "5.3",
+   "official": false
   },
   {
    "abbr": "BYOD",
@@ -8113,6 +8148,13 @@ window.DATA = {
    "full": "Cloud Access Security Broker",
    "zh": "監控並控管使用者對雲端服務的使用",
    "obj": "3.2",
+   "official": false
+  },
+  {
+   "abbr": "CEO",
+   "full": "Chief Executive Officer",
+   "zh": "執行長",
+   "obj": "5.6",
    "official": false
   },
   {
@@ -8284,6 +8326,13 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "DSS",
+   "full": "Data Security Standard",
+   "zh": "資料安全標準，與 PCI 合稱 PCI DSS",
+   "obj": "5.4",
+   "official": false
+  },
+  {
    "abbr": "EAP",
    "full": "Extensible Authentication Protocol",
    "zh": "傳遞驗證資訊的框架，用於 802.1X",
@@ -8382,10 +8431,24 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "GPS",
+   "full": "Global Positioning System",
+   "zh": "全球定位系統",
+   "obj": "4.5",
+   "official": false
+  },
+  {
    "abbr": "GRC",
    "full": "Governance, Risk, and Compliance",
    "zh": "治理、風險與合規",
    "obj": "5.1",
+   "official": false
+  },
+  {
+   "abbr": "HA",
+   "full": "High Availability",
+   "zh": "高可用性，系統盡量不中斷",
+   "obj": "3.4",
    "official": false
   },
   {
@@ -8424,6 +8487,20 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "HTTP",
+   "full": "Hypertext Transfer Protocol",
+   "zh": "未加密的網頁協定，TCP 80",
+   "obj": "2.4",
+   "official": false
+  },
+  {
+   "abbr": "HTTPS",
+   "full": "Hypertext Transfer Protocol Secure",
+   "zh": "以 TLS 加密的網頁協定，TCP 443",
+   "obj": "1.3",
+   "official": false
+  },
+  {
    "abbr": "IaaS",
    "full": "Infrastructure as a Service",
    "zh": "租用雲端的運算、儲存與網路",
@@ -8442,6 +8519,13 @@ window.DATA = {
    "full": "Identity and Access Management",
    "zh": "身分與存取管理",
    "obj": "4.5",
+   "official": false
+  },
+  {
+   "abbr": "ICMP",
+   "full": "Internet Control Message Protocol",
+   "zh": "傳送網路狀態訊息的協定，ping 使用",
+   "obj": "4.1",
    "official": false
   },
   {
@@ -8508,7 +8592,7 @@ window.DATA = {
    "official": true
   },
   {
-   "abbr": "IPSec",
+   "abbr": "IPsec",
    "full": "Internet Protocol Security",
    "zh": "在網路層提供加密與驗證",
    "obj": "3.2",
@@ -8522,10 +8606,24 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "ISO",
+   "full": "International Organization for Standardization",
+   "zh": "國際標準組織；題目中的 ISO 檔是光碟映像檔",
+   "obj": "5.5",
+   "official": false
+  },
+  {
    "abbr": "JIT",
    "full": "Just-in-Time",
    "zh": "需要時才短暫授權",
    "obj": "4.5",
+   "official": false
+  },
+  {
+   "abbr": "JRE",
+   "full": "Java Runtime Environment",
+   "zh": "執行 Java 程式所需的環境",
+   "obj": "4.3",
    "official": false
   },
   {
@@ -8568,6 +8666,13 @@ window.DATA = {
    "full": "Mandatory Access Control",
    "zh": "依 label 與 clearance 強制控管；另可指 Media Access Control 位址或 Message Authentication Code",
    "obj": "4.5",
+   "official": false
+  },
+  {
+   "abbr": "MD5",
+   "full": "Message Digest 5",
+   "zh": "已有碰撞問題的舊雜湊演算法",
+   "obj": "1.3",
    "official": false
   },
   {
@@ -8774,6 +8879,13 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "PCI",
+   "full": "Payment Card Industry",
+   "zh": "支付卡產業",
+   "obj": "5.4",
+   "official": false
+  },
+  {
    "abbr": "PCI DSS",
    "full": "Payment Card Industry Data Security Standard",
    "zh": "支付卡產業資料安全標準",
@@ -8816,6 +8928,13 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "PIN",
+   "full": "Personal Identification Number",
+   "zh": "個人識別碼",
+   "obj": "4.5",
+   "official": false
+  },
+  {
    "abbr": "PIR",
    "full": "Post-incident Reporting",
    "zh": "事件後的正式報告",
@@ -8828,6 +8947,13 @@ window.DATA = {
    "zh": "管理 digital certificate 的制度",
    "obj": "1.3",
    "official": true
+  },
+  {
+   "abbr": "PSK",
+   "full": "Pre-Shared Key",
+   "zh": "所有人共用的無線網路密碼",
+   "obj": "4.1",
+   "official": false
   },
   {
    "abbr": "QR",
@@ -8848,6 +8974,13 @@ window.DATA = {
    "full": "Redundant Array of Independent Disks",
    "zh": "以多顆磁碟提供容錯或效能",
    "obj": "3.4",
+   "official": false
+  },
+  {
+   "abbr": "RAM",
+   "full": "Random Access Memory",
+   "zh": "隨機存取記憶體",
+   "obj": "3.3",
    "official": false
   },
   {
@@ -8898,6 +9031,13 @@ window.DATA = {
    "zh": "蒐集廠商一般資訊",
    "obj": "5.3",
    "official": true
+  },
+  {
+   "abbr": "RFID",
+   "full": "Radio-Frequency Identification",
+   "zh": "以無線電讀取的感應標籤，用於門禁卡",
+   "obj": "2.5",
+   "official": false
   },
   {
    "abbr": "RFP",
@@ -8991,6 +9131,13 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "SAN",
+   "full": "Storage Area Network",
+   "zh": "儲存區域網路；在憑證中指 Subject Alternative Name",
+   "obj": "3.1",
+   "official": false
+  },
+  {
    "abbr": "SASE",
    "full": "Secure Access Service Edge",
    "zh": "SSE 加上 SD-WAN",
@@ -9033,6 +9180,13 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "SDN",
+   "full": "Software-Defined Networking",
+   "zh": "以軟體集中控制網路設備",
+   "obj": "3.1",
+   "official": false
+  },
+  {
    "abbr": "SELinux",
    "full": "Security-enhanced Linux",
    "zh": "為 Linux 加上 mandatory access control",
@@ -9051,6 +9205,13 @@ window.DATA = {
    "full": "SSH File Transfer Protocol",
    "zh": "透過 SSH 傳檔，TCP 22",
    "obj": "3.2",
+   "official": false
+  },
+  {
+   "abbr": "SHA256",
+   "full": "Secure Hash Algorithm 256",
+   "zh": "輸出 256 位元的雜湊演算法",
+   "obj": "1.3",
    "official": false
   },
   {
@@ -9145,6 +9306,27 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "SSH",
+   "full": "Secure Shell",
+   "zh": "加密的遠端終端協定，TCP 22",
+   "obj": "1.3",
+   "official": false
+  },
+  {
+   "abbr": "SSID",
+   "full": "Service Set Identifier",
+   "zh": "無線網路名稱",
+   "obj": "2.5",
+   "official": false
+  },
+  {
+   "abbr": "SSL",
+   "full": "Secure Sockets Layer",
+   "zh": "TLS 的前身，已淘汰",
+   "obj": "1.3",
+   "official": false
+  },
+  {
    "abbr": "SSO",
    "full": "Single Sign-on",
    "zh": "登入一次即可使用多個系統",
@@ -9180,6 +9362,13 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "TCP",
+   "full": "Transmission Control Protocol",
+   "zh": "可靠的連線導向傳輸協定",
+   "obj": "4.1",
+   "official": false
+  },
+  {
    "abbr": "TLS",
    "full": "Transport Layer Security",
    "zh": "加密網路傳輸的協定",
@@ -9208,11 +9397,39 @@ window.DATA = {
    "official": false
   },
   {
+   "abbr": "UAV",
+   "full": "Unmanned Aerial Vehicle",
+   "zh": "無人機",
+   "obj": "3.1",
+   "official": false
+  },
+  {
+   "abbr": "UDP",
+   "full": "User Datagram Protocol",
+   "zh": "不建立連線的傳輸協定",
+   "obj": "4.1",
+   "official": false
+  },
+  {
+   "abbr": "UEFI",
+   "full": "Unified Extensible Firmware Interface",
+   "zh": "取代傳統 BIOS 的開機韌體介面",
+   "obj": "2.4",
+   "official": false
+  },
+  {
    "abbr": "UPS",
    "full": "Uninterruptible Power Supply",
    "zh": "停電時立即供電的電池設備",
    "obj": "3.4",
    "official": true
+  },
+  {
+   "abbr": "URL",
+   "full": "Uniform Resource Locator",
+   "zh": "網址",
+   "obj": "2.3",
+   "official": false
   },
   {
    "abbr": "USB",
@@ -9233,6 +9450,13 @@ window.DATA = {
    "full": "Virtual Local Area Network",
    "zh": "以設定切分的邏輯網路",
    "obj": "3.1",
+   "official": false
+  },
+  {
+   "abbr": "VM",
+   "full": "Virtual Machine",
+   "zh": "虛擬機",
+   "obj": "2.4",
    "official": false
   },
   {
@@ -9257,6 +9481,13 @@ window.DATA = {
    "official": true
   },
   {
+   "abbr": "WEP",
+   "full": "Wired Equivalent Privacy",
+   "zh": "已被破解的舊無線加密方式",
+   "obj": "2.4",
+   "official": false
+  },
+  {
    "abbr": "WIPS",
    "full": "Wireless Intrusion Prevention System",
    "zh": "偵測並阻擋無線威脅",
@@ -9268,6 +9499,13 @@ window.DATA = {
    "full": "Write Once, Read Many",
    "zh": "寫入後不可修改的儲存方式",
    "obj": "3.4",
+   "official": false
+  },
+  {
+   "abbr": "WPA3",
+   "full": "Wi-Fi Protected Access 3",
+   "zh": "目前的無線安全標準",
+   "obj": "4.1",
    "official": false
   },
   {

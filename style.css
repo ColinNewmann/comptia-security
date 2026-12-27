@@ -145,3 +145,51 @@ mark { background: var(--mark); color: inherit }
   table.c4, table.c5 { min-width: 560px } td, th { padding-right: 10px }
   .terms thead { display: none } .terms tr { display: grid; grid-template-columns: 5.5em 1fr auto; padding: 10px 0; border-bottom: 1px solid var(--line) } .terms td { border: 0; padding: 0 8px 0 0 } .terms td:nth-child(3) { grid-column: 2; grid-row: 2 }
 }
+
+/* 模擬考 */
+.exam h2 { margin: 36px 0 10px; font-size: 23px } .exam h1 + p { max-width: 44em }
+.note { color: var(--soft); font-size: 15px; max-width: 50em }
+.bad { color: var(--bad); font-weight: 600 }
+.drop { display: grid; gap: 6px; max-width: 47em; padding: 34px 28px; border: 2px dashed var(--soft); border-radius: 4px; cursor: pointer }
+.drop b { font-size: 21px } .drop:hover, .drop.over { background: var(--field) } .drop input { margin-top: 10px; max-width: 100% }
+.line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; max-width: 54em; padding: 12px 0; border-bottom: 1px solid var(--line) }
+.line > span { flex: 1 1 260px; line-height: 1.5 } .line small { display: block; font-size: 14.5px; color: var(--soft) }
+a.btn { display: inline-block; text-decoration: none; line-height: 1.7 }
+.link { border: 0; padding: 0 6px; background: none; text-decoration: underline }
+.modes { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 0 0 12px; padding: 0; border: 0 } .modes legend { padding: 0; font-weight: 600; font-size: 15px } .modes label { min-height: 40px; display: flex; gap: 8px; align-items: center }
+input[type=radio], input[type=checkbox] { width: 18px; height: 18px; flex: none; accent-color: var(--ink) }
+.examining .top, .examining footer { display: none } .examining main { padding-top: 0 }
+.bar { position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; margin: 0 -24px 24px; padding: 10px 24px; background: var(--d1); color: #fff }
+.bar b { margin-right: auto } .bar .btn { min-height: 42px; border-color: #fff; background: transparent; color: #fff } .bar .btn.main { background: #fff; color: #14171f }
+#clock { font-variant-numeric: tabular-nums; font-weight: 600 } #clock.low { background: #fff; color: #ac2230; padding: 0 10px }
+.desk { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 40px; align-items: start } #sheet:focus { outline: none }
+.no { margin: 0; color: var(--soft); font-weight: 600 }
+.stem { max-width: 47em; font-size: 18px; line-height: 1.6 } .stem p { margin: 0 0 .8em } .stem ul { margin: 0 0 .8em; padding-left: 1.4em }
+.pbq { display: block; width: 100%; max-width: 680px; margin: 0 0 18px; background: #fff; border: 1px solid var(--line) }
+.pick1 { display: flex; gap: 12px; align-items: flex-start; max-width: 47em; min-height: 50px; margin: 0 0 8px; padding: 11px 16px; border: 1px solid var(--soft); border-radius: 4px; line-height: 1.5; cursor: pointer }
+.pick1 input { margin-top: 3px } .pick1:hover { background: var(--field) } .pick1:has(:checked) { border: 2px solid var(--t1); padding: 10px 15px; background: var(--field) } .pick1:has(:disabled) { cursor: default; color: var(--soft) }
+.hint { min-height: 1.8em; margin: 0; color: var(--soft); font-size: 15px }
+.pf { max-width: 47em } .f { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 8px 18px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.5 }
+.fw { min-width: 640px } .fw td { padding-right: 8px } .pf input { width: 100%; height: 46px; padding: 0 12px; border: 1px solid var(--soft); border-radius: 4px; background: var(--bg) }
+#grid { position: sticky; top: 84px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px }
+#grid button { position: relative; height: 36px; padding: 0; border: 1px solid var(--soft); border-radius: 3px; background: var(--bg); font-size: 14px; font-variant-numeric: tabular-nums }
+#grid .done { background: var(--ink); color: var(--bg) } #grid .flag::after { content: ""; position: absolute; top: 0; right: 0; border: 6px solid; border-color: var(--bad) var(--bad) transparent transparent } #grid [aria-current] { outline: 3px solid var(--t1); outline-offset: 1px }
+dialog { max-width: 30em; padding: 24px; border: 2px solid var(--ink); border-radius: 4px; background: var(--bg); color: var(--ink) } dialog::backdrop { background: #000a } dialog h2 { margin: 0 0 8px }
+.sum { display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: center } .sum p { margin: 0; flex: 1 1 280px; max-width: 40em } .sum .big { flex: none; font-size: 72px; font-weight: 800; line-height: 1.1 } .big small { font-size: 28px; font-weight: 400 }
+.bd { display: grid; grid-template-columns: 210px minmax(0, 1fr) 250px; gap: 16px; align-items: center; max-width: 62em; padding: 7px 0; line-height: 1.4 }
+.tr { height: 20px } .tr > i { display: block; height: 100%; background: color-mix(in srgb, var(--t) 24%, var(--bg)); border-radius: 0 4px 4px 0; overflow: hidden } .tr > i > i { display: block; height: 100%; background: var(--t) }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px } .chips [aria-pressed=true] { background: var(--ink); color: var(--bg) }
+.it { max-width: 52em; padding: 28px 0; border-bottom: 2px solid var(--ink) } .it h3 { margin: 0 0 12px; font-size: 19px }
+.it em { display: inline-block; margin: 0 0 0 10px; padding: 0 8px; border: 1px solid currentColor; border-radius: 3px; font-style: normal; font-size: 14px; font-weight: 600; line-height: 1.7 } .it em.g { color: var(--ok) } .it em.b { color: var(--bad) }
+.ro { margin: 0 0 8px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 4px } .ro.ok { border: 2px solid var(--ok) } .ro.miss { border: 2px solid var(--bad) } .ro p { margin: 0; line-height: 1.65 } .ro p > em:first-child { margin-left: 0 } .ro .ru { overflow-wrap: anywhere }
+.ab { display: block; font-size: 15px; line-height: 1.6; color: var(--soft) } .ab b { color: var(--ink) } .why { font-size: 16px }
+.it h4 { margin: 18px 0 8px; font-size: 16.5px } .it details { margin: 10px 0 } .it summary { cursor: pointer; font-weight: 600 } .src { margin: 12px 0 0; font-size: 14.5px; color: var(--soft) }
+@media (max-width: 860px) {
+  .bar { margin: 0 -16px 18px; padding: 8px 16px; gap: 6px 14px; font-size: 15px } .bar b { flex: 1 1 55% } #finish { order: 1 } #pos { order: 2 } #clock { order: 3; margin-right: auto } #leave { order: 4 } .bar .btn { padding: 4px 12px }
+  .desk { grid-template-columns: 1fr } #grid { position: static; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)) } #grid button { height: 42px }
+  .f { grid-template-columns: 1fr } .bd { grid-template-columns: 1fr auto; gap: 2px 12px } .bd .tr { grid-column: 1 / -1; grid-row: 2 } .bd .vl { font-size: 14.5px }
+}
+@media (max-width: 480px) { .top nav { gap: 0 } .top nav a { padding: 8px 5px; font-size: 14px } .brand { font-size: 17px } }
+
+.exam #unlock { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0; }
+.exam #pass { font: inherit; padding: .5rem .7rem; flex: 1 1 14rem; max-width: 22rem; border: 1px solid currentColor; border-radius: 6px; background: transparent; color: inherit; }

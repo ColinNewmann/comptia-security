@@ -78,7 +78,7 @@ IP | Internet Protocol | 網際網路通訊協定 | 2.5 | y
 IPAM | Internet Protocol Address Management | 管理與追蹤 IP 位址分配 | 4.3 |
 IPFIX | Internet Protocol Flow Information Export | 以 NetFlow v9 為基礎的開放流量標準 | 4.8 | y
 IPS | Intrusion Prevention System | 偵測並阻擋入侵 | 4.1 | y
-IPSec | Internet Protocol Security | 在網路層提供加密與驗證 | 3.2 | y
+IPsec | Internet Protocol Security | 在網路層提供加密與驗證 | 3.2 | y
 ISAC | Information Sharing and Analysis Center | 同產業共享情資的組織 | 2.1 |
 JIT | Just-in-Time | 需要時才短暫授權 | 4.5 |
 KEV | Known Exploited Vulnerabilities | CISA 的已知遭利用弱點清單 | 2.1 |
@@ -190,3 +190,37 @@ WORM | Write Once, Read Many | 寫入後不可修改的儲存方式 | 3.4 |
 XDR | Extended Detection and Response | 跨端點、網路、雲端的偵測與回應 | 4.1 | y
 XSS | Cross-Site Scripting | 在其他使用者瀏覽器執行惡意碼 | 2.5 |
 ZTNA | Zero Trust Network Access | 只開放個別應用程式的存取方式 | 3.2 |
+API | Application Programming Interface | 程式之間交換資料的介面 | 3.1 |
+AP | Access Point | 無線存取點 | 4.1 |
+AV | Asset Value | 資產價值；在紀錄中也常指 Antivirus 防毒 | 5.2 |
+BGP | Border Gateway Protocol | 網際網路骨幹交換路由的協定 | 4.8 |
+BPA | Business Partners Agreement | 規範合夥雙方權利義務與利潤分配 | 5.3 |
+CEO | Chief Executive Officer | 執行長 | 5.6 |
+GPS | Global Positioning System | 全球定位系統 | 4.5 |
+HA | High Availability | 高可用性，系統盡量不中斷 | 3.4 |
+HTTP | Hypertext Transfer Protocol | 未加密的網頁協定，TCP 80 | 2.4 |
+HTTPS | Hypertext Transfer Protocol Secure | 以 TLS 加密的網頁協定，TCP 443 | 1.3 |
+ICMP | Internet Control Message Protocol | 傳送網路狀態訊息的協定，ping 使用 | 4.1 |
+ISO | International Organization for Standardization | 國際標準組織；題目中的 ISO 檔是光碟映像檔 | 5.5 |
+JRE | Java Runtime Environment | 執行 Java 程式所需的環境 | 4.3 |
+MD5 | Message Digest 5 | 已有碰撞問題的舊雜湊演算法 | 1.3 |
+PCI | Payment Card Industry | 支付卡產業 | 5.4 |
+DSS | Data Security Standard | 資料安全標準，與 PCI 合稱 PCI DSS | 5.4 |
+PIN | Personal Identification Number | 個人識別碼 | 4.5 |
+PSK | Pre-Shared Key | 所有人共用的無線網路密碼 | 4.1 |
+RAM | Random Access Memory | 隨機存取記憶體 | 3.3 |
+RFID | Radio-Frequency Identification | 以無線電讀取的感應標籤，用於門禁卡 | 2.5 |
+SAN | Storage Area Network | 儲存區域網路；在憑證中指 Subject Alternative Name | 3.1 |
+SDN | Software-Defined Networking | 以軟體集中控制網路設備 | 3.1 |
+SHA256 | Secure Hash Algorithm 256 | 輸出 256 位元的雜湊演算法 | 1.3 |
+SSH | Secure Shell | 加密的遠端終端協定，TCP 22 | 1.3 |
+SSID | Service Set Identifier | 無線網路名稱 | 2.5 |
+SSL | Secure Sockets Layer | TLS 的前身，已淘汰 | 1.3 |
+TCP | Transmission Control Protocol | 可靠的連線導向傳輸協定 | 4.1 |
+UAV | Unmanned Aerial Vehicle | 無人機 | 3.1 |
+UDP | User Datagram Protocol | 不建立連線的傳輸協定 | 4.1 |
+UEFI | Unified Extensible Firmware Interface | 取代傳統 BIOS 的開機韌體介面 | 2.4 |
+URL | Uniform Resource Locator | 網址 | 2.3 |
+VM | Virtual Machine | 虛擬機 | 2.4 |
+WEP | Wired Equivalent Privacy | 已被破解的舊無線加密方式 | 2.4 |
+WPA3 | Wi-Fi Protected Access 3 | 目前的無線安全標準 | 4.1 |

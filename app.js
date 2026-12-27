@@ -24,6 +24,7 @@ function home() {
       <div><h3>考試資訊</h3><p>最多 90 題、90 分鐘，含選擇題與 performance-based questions。通過分數為 750（範圍 100–900），以英文應試。</p></div>
       <div><h3>建議讀法</h3><p>先讀教學，再翻 flashcards，最後做小測驗。答錯時，每個選項的理由都要看懂，因為考試常把這些選項互換。</p></div>
       <div><h3>練習量</h3><p>共 ${total} 題英文小測驗附中文詳解、${cards} 張 <a href="#cards">flashcards</a>，以及 ${terms.length} 筆<a href="#terms">縮寫</a>。</p></div>
+      <div><h3>模擬考</h3><p>輸入題庫密碼，就能在<a href="#exam">模擬考</a>計時作答 3 份 90 題的考卷，交卷後看中文詳解與 domain 分析。</p></div>
       <div><h3>「PDF 未收錄」標籤</h3><p>表示在 Professor Messer SY0-701 Course Notes 找不到該主題或名詞，只能從這裡讀。</p></div>
     </div></div>`;
 }
@@ -133,6 +134,7 @@ function search() {
     return { s, score: (t.includes(phrase) ? 20 : 0) + w.filter(x => t.includes(x)).length * 6 + Math.min(b.split(phrase).length - 1, 5) };
   }).filter(Boolean).sort((a, b) => b.score - a.score);
   const snip = s => { const at = Math.max(0, Math.min(...w.map(x => { const n = s.toLowerCase().indexOf(x); return n < 0 ? 1e9 : n; })) - 40); return at > 1e8 ? s.slice(0, 120) : (at ? '…' : '') + s.slice(at, at + 150) + (s.length > at + 150 ? '…' : ''); };
+  window.Exam.leave(); shown = '';
   shell.classList.remove('with-side');
   main.innerHTML = `<div class="plain"><h1>搜尋「${esc(q.value.trim())}」</h1>${
     abbr.length ? `<h2>縮寫</h2><table class="terms"><tbody>${termRows(abbr, re)}</tbody></table>` : ''}${
@@ -149,14 +151,15 @@ document.addEventListener('click', e => {
   const searching = q.value !== ''; q.value = '';
   if (searching && a.getAttribute('href') === (location.hash || '#home')) { e.preventDefault(); route(); }
 });
-document.addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
+document.addEventListener('keydown', e => { if (e.key === '/' && !document.body.classList.contains('examining') && !/INPUT|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); q.focus(); } });
 
 let shown = '';
 function route() {
+  window.Exam.leave();
   const h = location.hash.slice(1) || 'home', m = /^(o\d-\d)(?:-(cards|quiz|s\d+))?$/.exec(h), o = m && bySlug[m[1]];
   const view = m?.[2] === 'cards' || m?.[2] === 'quiz' ? m[2] : 'read';
   shell.classList.toggle('with-side', !!o);
-  document.querySelectorAll('.top nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + (o ? '' : h)));
+  document.querySelectorAll('.top nav a').forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + (o ? '' : /^exam/.test(h) ? 'exam' : h)));
   if (o) {
     const key = o.slug + view, anchor = m[2]?.[0] === 's' ? h : '';
     if (key === shown && anchor && document.getElementById(anchor)) { document.getElementById(anchor).scrollIntoView(); return; }
@@ -168,6 +171,7 @@ function route() {
   }
   shown = '';
   document.title = 'Security+ SY0-801 中文教學';
+  if (/^exam(-|$)/.test(h)) { document.title = '模擬考｜Security+ SY0-801'; window.Exam.render(main, h); return; }
   if (h === 'cards') cardsPage(); else if (h === 'terms') termsPage(); else { home(); scrollTo(0, 0); }
 }
 addEventListener('hashchange', route);
