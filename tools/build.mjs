@@ -23,7 +23,9 @@ marked.use({
   renderer: {
     table(t) {
       const row = (cells, tag) => '<tr>' + cells.map(c => `<${tag}>${this.parser.parseInline(c.tokens)}</${tag}>`).join('') + '</tr>';
-      return `<div class="scroll"><table class="c${t.header.length}"><thead>${row(t.header, 'th')}</thead><tbody>${t.rows.map(r => row(r, 'td')).join('')}</tbody></table></div>`;
+      const heads = t.header.map(h => strip(this.parser.parseInline(h.tokens)).replace(/"/g, '&quot;'));
+      const body = t.rows.map(r => '<tr>' + r.map((c, i) => `<td data-h="${heads[i]}">${this.parser.parseInline(c.tokens)}</td>`).join('') + '</tr>').join('');
+      return `<div class="scroll"><table class="c${t.header.length}"><thead>${row(t.header, 'th')}</thead><tbody>${body}</tbody></table></div>`;
     },
     blockquote(t) {
       const html = this.parser.parse(t.tokens);
